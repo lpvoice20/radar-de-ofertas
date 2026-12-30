@@ -1,1 +1,2 @@
 # radar-de-ofertas
+<!-- redeploy -->
